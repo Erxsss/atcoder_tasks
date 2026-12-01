@@ -6,7 +6,7 @@ ll e=1000000007;
 int main(){
     int n; 
     cin>>n;
-    vector<int> dp(n);
+    vector<ll> dp(n);
     for(int i=1 ; i<=n; i++){
         if(i<=6){
             int urj=1;
