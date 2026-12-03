@@ -1,6 +1,6 @@
 #include<iostream>
 using namespace std;
-int e=1000000007;
+long long e=1000000007;
 int main(){
     long long n,a,b,c, ans, real; 
     cin>>n;
