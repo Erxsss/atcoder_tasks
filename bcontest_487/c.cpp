@@ -11,6 +11,8 @@ int main(){
         }
     }
     char step;
-    int row=0, col=0 ;
-    for(int i )
+    int row=0, col=0 , count=1;
+    while(row!=n-1 && col!=n-1){
+        if(a[row][col]>)
+    }
 }
