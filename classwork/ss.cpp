@@ -25,3 +25,4 @@ int main(){
         cout<<a[i]<<endl;
     }
 }
+naba@ressplus.com
